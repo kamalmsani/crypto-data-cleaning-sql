@@ -1,0 +1,1 @@
+update datacleaning.crypto-daily set measure_name = section where measure_name is null or length(measure_name) = 0;
