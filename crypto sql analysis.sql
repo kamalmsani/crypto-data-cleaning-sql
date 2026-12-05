@@ -1,0 +1,4 @@
+update datacleaning.crypto-daily set measure_name = section where measure_name is null or length(measure_name) = 0;
+select d.measure_name, d.value_number as distribution_value, p.value_number as payload_value from datacleaning.crypto_daily d join datacleaning.crypto_daily p on d.measure_name = p.measure_name and d.section < p.section;
+select d.measure_name, d.value_number - p.value_number as difference from datacleaning.crypto_daily d join datacleaning.crypto_daily p on d.measure_name = p.measure_name and d.section < p.section order by difference desc;
+select section, COUNT(*) AS rows_count, MAX(value_number) as biggest_value, MIN(value_number) as smallest_value from datacleaning.crypto_daily group by section order by rows_count desc;
