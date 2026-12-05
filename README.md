@@ -16,7 +16,8 @@ Columns: measure_name, Section, Value, value_number.
 - Found the biggest values using `ORDER BY` and `LIMIT`. The total volume (9.79T micro USDC) matches my Power BI dashboard.
 
 ## File
-- `crypto data cleaning.sql` - the cleaning query
+- `crypto data cleaning.sql` - the cleaning query - crypto sql analysis.sql
+- analysis queries using JOIN, GROUP BY, COUNT, MAX, MIN and ORDER BY
 
 ## Tools
 MySQL Workbench, SQL, Power BI
